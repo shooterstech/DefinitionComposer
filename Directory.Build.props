@@ -1,0 +1,9 @@
+<Project>
+  <Import Project="$(MSBuildThisFileDirectory)Directory.Build.local.props"
+          Condition="Exists('$(MSBuildThisFileDirectory)Directory.Build.local.props')" />
+
+  <PropertyGroup>
+    <UseLocalBabelFish Condition="'$(UseLocalBabelFish)' == ''">true</UseLocalBabelFish>
+    <BabelFishCoreVersion Condition="'$(BabelFishCoreVersion)' == ''">2.1.13-beta.13</BabelFishCoreVersion>
+  </PropertyGroup>
+</Project>
